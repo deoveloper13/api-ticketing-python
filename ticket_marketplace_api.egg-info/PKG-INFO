@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: ticket-marketplace-api
+Version: 0.1.0
+Summary: Backend REST API Marketplace Penjualan Tiket Event (Fase 1 MVP)
+Requires-Python: >=3.12
+Requires-Dist: fastapi<1.0.0,>=0.115.0
+Requires-Dist: uvicorn[standard]<1.0.0,>=0.32.0
+Requires-Dist: pydantic[email]<3.0.0,>=2.10.0
+Requires-Dist: pydantic-settings<3.0.0,>=2.6.0
+Requires-Dist: sqlalchemy[asyncio]<3.0.0,>=2.0.36
+Requires-Dist: asyncpg<1.0.0,>=0.30.0
+Requires-Dist: alembic<2.0.0,>=1.14.0
+Requires-Dist: redis<6.0.0,>=5.2.0
+Requires-Dist: pyjwt<3.0.0,>=2.10.0
+Requires-Dist: pwdlib[argon2]<1.0.0,>=0.2.1
+Requires-Dist: segno<2.0.0,>=1.6.1
+Requires-Dist: aiosmtplib<4.0.0,>=3.0.2
+Requires-Dist: httpx<1.0.0,>=0.28.0
+Provides-Extra: dev
+Requires-Dist: pytest<9.0.0,>=8.3.0; extra == "dev"
+Requires-Dist: pytest-asyncio<1.0.0,>=0.24.0; extra == "dev"
+Requires-Dist: ruff<1.0.0,>=0.8.0; extra == "dev"
